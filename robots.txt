@@ -1,0 +1,14 @@
+# robots.txt for https://syhaun.cn
+# 由 Hexo 从 source/robots.txt 原样发布（skip_render 之外，txt 不会被渲染）
+
+User-agent: *
+Allow: /
+
+# 不索引这些无意义路径
+Disallow: /js/
+Disallow: /css/
+Disallow: /lib/
+Disallow: /images/
+
+# 站点地图
+Sitemap: https://syhaun.cn/sitemap.xml
