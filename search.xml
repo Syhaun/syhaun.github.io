@@ -4,13 +4,27 @@
   
     
     <entry>
-      <title>demo</title>
-      <link href="/2026/12/01/demo/"/>
-      <url>/2026/12/01/demo/</url>
+      <title>ebpf_1</title>
+      <link href="/2026/12/03/ebpf-1/"/>
+      <url>/2026/12/03/ebpf-1/</url>
       
-        <content type="html"><![CDATA[<p><img src="/images/posts/demo/image.png" alt="alt text"><br><img src="/images/posts/demo/image-1.png" alt="alt text"><br><img src="/images/posts/demo/image-2.png" alt="alt text"><br><img src="/images/posts/demo/image-3.png" alt="alt text"></p>]]></content>
+        <content type="html"><![CDATA[<!-- 正文开始 --><h2 id="小标题"><a href="#小标题" class="headerlink" title="小标题"></a>小标题</h2><p>正文内容。</p><span id="more"></span><h2 id="正文续"><a href="#正文续" class="headerlink" title="正文续"></a>正文续</h2><p>更多内容。</p>]]></content>
       
       
+      <categories>
+          
+          <category> 分类名 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 标签一 </tag>
+            
+            <tag> 标签二 </tag>
+            
+        </tags>
       
     </entry>
     
