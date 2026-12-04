@@ -8,21 +8,23 @@
       <link href="/2026/12/03/ebpf-1/"/>
       <url>/2026/12/03/ebpf-1/</url>
       
-        <content type="html"><![CDATA[<!-- 正文开始 --><h2 id="小标题"><a href="#小标题" class="headerlink" title="小标题"></a>小标题</h2><p>正文内容。</p><span id="more"></span><h2 id="正文续"><a href="#正文续" class="headerlink" title="正文续"></a>正文续</h2><p>更多内容。</p>]]></content>
+        <content type="html"><![CDATA[<h1 id="初入ebpf"><a href="#初入ebpf" class="headerlink" title="初入ebpf"></a>初入ebpf</h1><h1 id="bpftrace感受"><a href="#bpftrace感受" class="headerlink" title="bpftrace感受"></a>bpftrace感受</h1><p><code>bpftrace -l &#39;tracepointsys_enter_*</code>:列出bpftrace所有的探针</p><p><img src="/images/posts/ebpf-1/image.png" alt="alt text"><br>打印helloworld</p><p><img src="/images/posts/ebpf-1/image-1.png" alt="alt text"><br>系统每个进程每次调用openat()系统调用,把进程名和它要打开的文件路径打印到终端</p><p><img src="/images/posts/ebpf-1/image-2.png" alt="alt text"><br>按照进程名汇总系统调用,退出打印报告</p><p><img src="/images/posts/ebpf-1/image-3.png" alt="alt text"><br>统计所有名为 tail 的进程每次调用 read() 系统调用后返回的字节数，并为这些返回的字节数生成一张直方图</p><p><img src="/images/posts/ebpf-1/image-4.png" alt="alt text"><br>统计5秒内的进程级的事件并打印摘要  </p><p><img src="/images/posts/ebpf-1/image-5.png" alt="alt text">在99hz频率下分析内核堆栈,并打印频率计数</p><p><img src="/images/posts/ebpf-1/image-6.png" alt="alt text"><br>统计导致上下文切换的堆栈跟踪信息.</p><p><img src="/images/posts/ebpf-1/image-7.png" alt="alt text"><br>按照字节大小分组I&#x2F;O请求,以直方图的形式呈现.</p><p><img src="/images/posts/ebpf-1/image-8.png" alt="alt text">使用内核动追踪vfs_open()函数 </p>]]></content>
       
       
       <categories>
           
-          <category> 分类名 </category>
+          <category> 笔记 </category>
+          
+          <category> ebpf </category>
           
       </categories>
       
       
         <tags>
             
-            <tag> 标签一 </tag>
+            <tag> ebpf </tag>
             
-            <tag> 标签二 </tag>
+            <tag> bpftrace </tag>
             
         </tags>
       

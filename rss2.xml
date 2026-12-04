@@ -9,7 +9,7 @@
     <atom:link href="https://syhaun.cn/rss2.xml" rel="self" type="application/rss+xml"/>
     
     <description>幸福靠自己</description>
-    <pubDate>Thu, 03 Dec 2026 03:41:24 GMT</pubDate>
+    <pubDate>Fri, 04 Dec 2026 05:39:27 GMT</pubDate>
     <generator>http://hexo.io/</generator>
     
     <item>
@@ -18,21 +18,24 @@
       <guid>https://syhaun.cn/2026/12/03/ebpf-1/</guid>
       <pubDate>Thu, 03 Dec 2026 03:41:24 GMT</pubDate>
       
-      <description>&lt;!-- 正文开始 --&gt;
-
-&lt;h2 id=&quot;小标题&quot;&gt;&lt;a href=&quot;#小标题&quot; class=&quot;headerlink&quot; title=&quot;小标题&quot;&gt;&lt;/a&gt;小标题&lt;/h2&gt;&lt;p&gt;正文内容。&lt;/p&gt;</description>
+        
+        
+      <description>&lt;h1 id=&quot;初入ebpf&quot;&gt;&lt;a href=&quot;#初入ebpf&quot; class=&quot;headerlink&quot; title=&quot;初入ebpf&quot;&gt;&lt;/a&gt;初入ebpf&lt;/h1&gt;&lt;h1 id=&quot;bpftrace感受&quot;&gt;&lt;a href=&quot;#bpftrace感受&quot; class=&quot;headerli</description>
+        
       
       
       
-      <content:encoded><![CDATA[<!-- 正文开始 --><h2 id="小标题"><a href="#小标题" class="headerlink" title="小标题"></a>小标题</h2><p>正文内容。</p><span id="more"></span><h2 id="正文续"><a href="#正文续" class="headerlink" title="正文续"></a>正文续</h2><p>更多内容。</p>]]></content:encoded>
+      <content:encoded><![CDATA[<h1 id="初入ebpf"><a href="#初入ebpf" class="headerlink" title="初入ebpf"></a>初入ebpf</h1><h1 id="bpftrace感受"><a href="#bpftrace感受" class="headerlink" title="bpftrace感受"></a>bpftrace感受</h1><p><code>bpftrace -l &#39;tracepointsys_enter_*</code>:列出bpftrace所有的探针</p><p><img src="/images/posts/ebpf-1/image.png" alt="alt text"><br>打印helloworld</p><p><img src="/images/posts/ebpf-1/image-1.png" alt="alt text"><br>系统每个进程每次调用openat()系统调用,把进程名和它要打开的文件路径打印到终端</p><p><img src="/images/posts/ebpf-1/image-2.png" alt="alt text"><br>按照进程名汇总系统调用,退出打印报告</p><p><img src="/images/posts/ebpf-1/image-3.png" alt="alt text"><br>统计所有名为 tail 的进程每次调用 read() 系统调用后返回的字节数，并为这些返回的字节数生成一张直方图</p><p><img src="/images/posts/ebpf-1/image-4.png" alt="alt text"><br>统计5秒内的进程级的事件并打印摘要  </p><p><img src="/images/posts/ebpf-1/image-5.png" alt="alt text">在99hz频率下分析内核堆栈,并打印频率计数</p><p><img src="/images/posts/ebpf-1/image-6.png" alt="alt text"><br>统计导致上下文切换的堆栈跟踪信息.</p><p><img src="/images/posts/ebpf-1/image-7.png" alt="alt text"><br>按照字节大小分组I&#x2F;O请求,以直方图的形式呈现.</p><p><img src="/images/posts/ebpf-1/image-8.png" alt="alt text">使用内核动追踪vfs_open()函数 </p>]]></content:encoded>
       
       
-      <category domain="https://syhaun.cn/categories/%E5%88%86%E7%B1%BB%E5%90%8D/">分类名</category>
+      <category domain="https://syhaun.cn/categories/%E7%AC%94%E8%AE%B0/">笔记</category>
+      
+      <category domain="https://syhaun.cn/categories/%E7%AC%94%E8%AE%B0/ebpf/">ebpf</category>
       
       
-      <category domain="https://syhaun.cn/tags/%E6%A0%87%E7%AD%BE%E4%B8%80/">标签一</category>
+      <category domain="https://syhaun.cn/tags/ebpf/">ebpf</category>
       
-      <category domain="https://syhaun.cn/tags/%E6%A0%87%E7%AD%BE%E4%BA%8C/">标签二</category>
+      <category domain="https://syhaun.cn/tags/bpftrace/">bpftrace</category>
       
       
       <comments>https://syhaun.cn/2026/12/03/ebpf-1/#disqus_thread</comments>

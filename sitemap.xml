@@ -4,7 +4,7 @@
   <url>
     <loc>https://syhaun.cn/2026/12/03/ebpf-1/</loc>
     
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -58,22 +58,22 @@
 
   <url>
     <loc>https://syhaun.cn/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
 
   
   <url>
-    <loc>https://syhaun.cn/tags/%E6%A0%87%E7%AD%BE%E4%B8%80/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://syhaun.cn/tags/ebpf/</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://syhaun.cn/tags/%E6%A0%87%E7%AD%BE%E4%BA%8C/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://syhaun.cn/tags/bpftrace/</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -81,8 +81,15 @@
 
   
   <url>
-    <loc>https://syhaun.cn/categories/%E5%88%86%E7%B1%BB%E5%90%8D/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://syhaun.cn/categories/%E7%AC%94%E8%AE%B0/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://syhaun.cn/categories/%E7%AC%94%E8%AE%B0/ebpf/</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
