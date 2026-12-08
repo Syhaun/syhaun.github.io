@@ -1246,7 +1246,7 @@ pre .javascript .function {
 }
 .links-of-author a::before,
 .links-of-author span.exturl::before {
-  background: #ff9d30;
+  background: #ff3083;
   border-radius: 50%;
   content: ' ';
   display: inline-block;
@@ -2787,23 +2787,33 @@ body {
   background-position: 50% 50%;
 }
 .post {
-  margin-top: 60px;
-  margin-bottom: 60px;
-  padding: 25px;
+  margin-top: 24px;
+  margin-bottom: 24px;
+  padding: 20px 24px;
   -webkit-box-shadow: 0 0 5px rgba(202,203,203,0.5);
   -moz-box-shadow: 0 0 5px rgba(202,203,204,0.5);
 }
+.post-description,
+.post-excerpt {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #555;
+  margin: 10px 0;
+}
+.post-button {
+  margin-top: 12px;
+}
 .content-wrap {
-  opacity: 0.75;
+  opacity: 0.92;
 }
 .sidebar {
-  opacity: 0.75;
+  opacity: 0.92;
 }
 .header-inner {
-  background: rgba(255,255,255,0.75);
+  background: rgba(255,255,255,0.92);
 }
 .popup {
-  opacity: 0.75;
+  opacity: 0.92;
 }
 code {
   color: #ff7600;
