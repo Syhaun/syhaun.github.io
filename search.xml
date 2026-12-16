@@ -15,6 +15,10 @@
           
           <category> 笔记 </category>
           
+          <category> 内核 </category>
+          
+          <category> eBPF </category>
+          
       </categories>
       
       
@@ -22,7 +26,7 @@
             
             <tag> ebpf </tag>
             
-            <tag> libpdf </tag>
+            <tag> eunomia-bpf </tag>
             
         </tags>
       
@@ -31,7 +35,7 @@
     
     
     <entry>
-      <title>kernel-1</title>
+      <title>内存管理</title>
       <link href="/2026/12/04/kernel-1/"/>
       <url>/2026/12/04/kernel-1/</url>
       
@@ -40,16 +44,20 @@
       
       <categories>
           
-          <category> 分类名 </category>
+          <category> 笔记 </category>
+          
+          <category> 内核 </category>
+          
+          <category> 内存管理 </category>
           
       </categories>
       
       
         <tags>
             
-            <tag> 标签一 </tag>
+            <tag> 内核 </tag>
             
-            <tag> 标签二 </tag>
+            <tag> 内存管理 </tag>
             
         </tags>
       
@@ -68,6 +76,10 @@
       <categories>
           
           <category> 笔记 </category>
+          
+          <category> 内核 </category>
+          
+          <category> eBPF </category>
           
       </categories>
       
@@ -96,7 +108,9 @@
           
           <category> 笔记 </category>
           
-          <category> ebpf </category>
+          <category> 内核 </category>
+          
+          <category> eBPF </category>
           
       </categories>
       
